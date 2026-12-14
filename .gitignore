@@ -1,0 +1,5 @@
+node_modules/
+data/algebra2.db
+data/algebra2.db-*
+data/.secret
+.DS_Store

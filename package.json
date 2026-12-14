@@ -1,0 +1,15 @@
+{
+  "name": "algebra2-practice-portal",
+  "version": "1.0.0",
+  "description": "Algebra 2 Modules 1-4 Practice, Diagnostic & Testing Webapp with Privacy-Preserving Numeric Accounts, Trophy Case & Certificates",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "verify:curriculum": "node scripts/verify-curriculum.mjs",
+    "verify:api": "node scripts/verify-api.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
